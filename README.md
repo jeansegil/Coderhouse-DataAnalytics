@@ -1,17 +1,18 @@
-# Coderhouse - Data Analytics
+# Coderhouse - Data Analytics · Proyecto RetailPro
 
 Entregables del curso **Data Analytics de Coderhouse** (SQL Server + Power BI).
 
 **Alumno:** Jean Pierre Segil Collahuacho
 
-## Contenido
+## Contenido (carpeta `RetailPro/`)
 
-| Carpeta | Entrega | Descripción |
+| Archivo | Entrega | Descripción |
 |---|---|---|
-| `Modulo3/` | Pre-entrega 3 · Checkpoint: Script SQL de Ingeniería de Datos | `ventas_tech_db.sql`: crea la base `Ventas_Tech_DB` (categorias, clientes, productos, ventas) con PK, FK, datos iniciales y consultas de validación. |
+| `ventas_tech_db.sql` | Pre-entrega 3 · Checkpoint: Script SQL de Ingeniería de Datos | Crea la base `Ventas_Tech_DB` (categorias, clientes, productos, ventas) con PK, FK, datos iniciales y validación. |
+| `m4_consultas_negocio.sql` | Pre-entrega 4 · Consultas SQL de negocio | Resumen mensual, top 5 de productos, clientes recurrentes y productos por encima/debajo del promedio, con hallazgos. |
+| `m5_consultas_joins.sql` | Pre-entrega 5 · Consultas con JOINs | Vista base con INNER JOIN, clientes y productos sin ventas con LEFT JOIN y consolidado por canal con UNION ALL. |
 
 ## Cómo ejecutar
 
-1. Abrir `Modulo3/ventas_tech_db.sql` en SQL Server Management Studio (SSMS).
-2. Ejecutar el script completo (F5). Es repetible: se puede correr varias veces sin errores.
-3. Las consultas de validación devuelven 4, 5, 6 y 10 filas.
+1. Ejecutar `RetailPro/ventas_tech_db.sql` en SQL Server Management Studio (SSMS). Es repetible.
+2. Ejecutar `m4_consultas_negocio.sql` y `m5_consultas_joins.sql` sobre la base `Ventas_Tech_DB`.
